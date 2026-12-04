@@ -9,13 +9,13 @@
 <meta name="apple-mobile-web-app-title" content="Rattana One Chat">
 <meta name="theme-color" content="#0d1b3e">
 <!-- แอพรุ่นก่อน v2.0 หาเลขเวอร์ชันด้วยชื่อเดิม "Rattana Purchase Chat vX" ใน 1,500 ไบต์แรก — ป้ายนี้ทำให้เครื่องที่ยังเปิดรุ่นเก่าเห็นแถบ "มีเวอร์ชันใหม่" -->
-<meta name="x-app-legacy" content="Rattana Purchase Chat v2.65">
+<meta name="x-app-legacy" content="Rattana Purchase Chat v2.66">
 <!-- แอพรุ่น v2.0–v2.07 หาเลขเวอร์ชันด้วยชื่อ "RTN Chat Hub vX" — คงไว้ให้เครื่องที่ยังเปิดรุ่นเก่าเห็นแถบอัปเดต -->
-<meta name="x-app-legacy2" content="RTN Chat Hub v2.65">
-<title>Rattana One Chat v2.65</title>
+<meta name="x-app-legacy2" content="RTN Chat Hub v2.66">
+<title>Rattana One Chat v2.66</title>
 <script type="application/json" id="whatsNew">{"items":[
-["🎉","ระบบหลักกลับมาแล้ว","ใช้ One Chat ได้ตามปกติ แชทช่วงที่ระบบปิดดึงกลับมาให้แล้ว รูปช่วงนั้นให้ดูใน LINE OA Manager"],
-["📊","ไม่นับช่วงระบบปิดในสถิติ","24 พ.ย.–4 ธ.ค. ไม่นับเวลาตอบ และงดรางวัลสัปดาห์นี้ งานที่ยังค้างขึ้นรอตอบตามเดิม"]
+["🏷","แท็กสินค้าแม่นขึ้น","แท็กเฉพาะแชทแจ้งราคาสินค้าใหม่/ปรับราคา · ข้อความที่มี \"จัดซื้อ: ชื่อ\" แท็กคนนั้นตรงๆ · ไม่แท็กผิดจากชื่อคนแจ้งแล้ว"],
+["🧹","ล้างแท็กผิดที่ค้างอยู่","งานแท็กสินค้าในแชทอื่น 47 งานปิดให้แล้ว"]
 ]}</script>
 <link rel="icon" id="favicon" type="image/png" href="">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -1207,7 +1207,7 @@ body.dark .ov-g.good .w{color:#7be0a3}body.dark .ov-g.bad .w{color:#ff8a7e}
     <div id="liteOffer" style="margin-top:10px"><button class="btn btn-outline btn-sm" type="button" onclick="liteSetup()">🛟 ใช้โหมดชั่วคราว (Apps Script)</button></div>
     <div class="lg-wait" role="status"><div class="lg-spin"></div><b id="lgWaitMsg">กำลังเปิดแอพ…</b><div class="sub" id="lgWaitSub"></div>
       <div class="acts"><button class="btn btn-gold" type="button" onclick="retryGate()">ลองใหม่เดี๋ยวนี้</button><button class="btn btn-outline" type="button" onclick="doLogout()">ออกจากระบบ</button></div></div>
-    <div style="font-size:10px;color:var(--sub);margin-top:14px">Rattana One Chat v2.65 · 04/12/2569</div>
+    <div style="font-size:10px;color:var(--sub);margin-top:14px">Rattana One Chat v2.66 · 04/12/2569</div>
   </div>
 </div>
 
@@ -1257,7 +1257,7 @@ body.dark .ov-g.good .w{color:#7be0a3}body.dark .ov-g.bad .w{color:#ff8a7e}
   <i class="brand-mark" style="width:40px;height:40px" aria-hidden="true"></i>
   <div style="min-width:0" id="hdrAcct" onclick="toggleAcctMenu(event)">
     <div class="logo-text">Rattana <span>One Chat</span></div>
-    <span class="logo-sub" id="hdrGreet">แชท LINE · v2.65</span>
+    <span class="logo-sub" id="hdrGreet">แชท LINE · v2.66</span>
   </div>
   <div class="hdr-r">
     <div class="noti-wrap" id="notiWrap">
@@ -1555,7 +1555,7 @@ body.dark .ov-g.good .w{color:#7be0a3}body.dark .ov-g.bad .w{color:#ff8a7e}
 
 <script>
 // ═══════════════════════════════════════════════════════════
-//  Rattana One Chat v2.65 (เดิม RTN Chat Hub) — แชท LINE OA หลายบัญชี (จัดซื้อ · Rattana Official · Rattana Mart) + แดชบอร์ดการตอบแชท
+//  Rattana One Chat v2.66 (เดิม RTN Chat Hub) — แชท LINE OA หลายบัญชี (จัดซื้อ · Rattana Official · Rattana Mart) + แดชบอร์ดการตอบแชท
 //  (เดิมชื่อ Rattana Purchase Chat — v2.0 22/09/2569 เพิ่มหลายบัญชี: ล็อกอินครั้งเดียว เลือกบัญชี สิทธิ์และการตั้งค่าแยกต่อบัญชี)
 //  v2.01: ส่งเร็วขึ้น — เรียก pur-send ที่โตเกียว (ข้างฐานข้อมูล) + ปลุกเครื่องไว้ตอนเริ่มพิมพ์
 //  v2.02: บัญชีเลือกได้ว่า "แบ่งงานรายแชท" หรือไม่ (pur_settings.use_assignee) — ปิดแล้วซ่อนผู้รับผิดชอบ/รหัส PU ทั้งแอพ
@@ -1622,6 +1622,7 @@ body.dark .ov-g.good .w{color:#7be0a3}body.dark .ov-g.bad .w{color:#ff8a7e}
 //  v2.63 (24/11/2569): โหมดชั่วคราวเช็คการเปลี่ยนแปลงทุก 4 วินาที (Lite v1.4 apiStamp) แชทใหม่ขึ้นเร็วขึ้น
 //  v2.64 (24/11/2569): โหมดชั่วคราวดึงข้อความล่วงหน้า (msgsMany · Lite v1.6 แคชต่อแชท) เปิดแชทขึ้นทันที · ปุ่มรีเฟรชไม่เรียก Supabase · เทียบข้อความใหม่ด้วยรหัสข้อความสุดท้าย
 //  v2.65 (04/12/2569): ไม่นับงานช่วงระบบปิด 24/11–04/12 09:30 ในสถิติ/ภาพรวม/รางวัล (pur_outage)
+//  v2.66 (04/12/2569): คำอธิบายแท็กสินค้าตามกติกาใหม่ (pur-product-tag v1.1.0 — เฉพาะแชทแจ้งราคา · บรรทัด "จัดซื้อ:" · ทีละบรรทัด)
 //  ฐานข้อมูล: Supabase (ตาราง pur_*  ดู supabase/pur-schema.sql)
 //  ส่งข้อความ: Edge Function pur-send · รับข้อความ: pur-webhook-line
 // ═══════════════════════════════════════════════════════════
@@ -6503,7 +6504,7 @@ function prodCardHtml(){
   const cfg = prodInfo?.cfg || {}, sy = prodInfo?.sync, on = cfg.pddt_url && cfg.enabled !== false;
   const inp = (id, v, ph, w) => `<input class="input" id="${id}" value="${esc(v || '')}" placeholder="${esc(ph)}"${w ? ` style="width:${w}"` : ''}>`;
   return `<div class="card card-gold" id="prodCard"><div class="card-head"><h3>🏷 แท็กผู้รับผิดชอบสินค้าอัตโนมัติ · ${esc(acctName())}</h3>
-    <div class="hint">มีคนพิมพ์ชื่อสินค้า/ยี่ห้อ (หรือส่งรูปสินค้า — ถ้าเปิดอ่านรูปไว้) ในแชท → ระบบหาผู้รับผิดชอบจากชีท แล้วเปิดงาน <b>"แท็กถึงคุณ"</b> ให้คนนั้น นับเวลาตอบ + แจ้งเตือนเหมือนโดน @ ·
+    <div class="hint"><b>เฉพาะแชท "แจ้งราคาสินค้าใหม่/ปรับราคา"</b> (แชทอื่นไม่แท็ก) — ข้อความแจ้งของใกล้หมด/ขอสอบถามที่มีบรรทัด <b>"จัดซื้อ: ชื่อ (ชื่อเล่น)"</b> แท็กคนนั้นคนเดียว · ข้อความอื่นจับชื่อสินค้าทีละบรรทัด (ไม่นับบรรทัดแจ้งโดย/คลัง/ขอสั่ง) · ข่าว @All ไม่แท็ก · มีคนพิมพ์ชื่อสินค้า/ยี่ห้อ (หรือส่งรูปสินค้า — ถ้าเปิดอ่านรูปไว้) → ระบบหาผู้รับผิดชอบจากชีท แล้วเปิดงาน <b>"แท็กถึงคุณ"</b> ให้คนนั้น นับเวลาตอบ + แจ้งเตือนเหมือนโดน @ ·
       ไม่ส่งอะไรเข้า LINE · ไม่แท็กถ้าผู้รับผิดชอบสินค้าเป็นผู้รับผิดชอบแชทอยู่แล้ว · ข้อความพิมพ์ต้องตรงชื่อสินค้า (ยี่ห้อ + รายละเอียด) — คำทั่วไปที่บังเอิญเป็นชื่อยี่ห้อไม่นับ · รูปที่ AI อ่านได้จับจากยี่ห้อได้ · ซิงก์ชีทใหม่ทุกวัน 05:40</div></div>
     <div class="card-body">
       <div class="field"><label>ชีทสินค้า (เช่น PDDT) — ชื่อสินค้า / เวนเดอร์</label>${inp('prUrl', cfg.pddt_url, 'https://docs.google.com/spreadsheets/d/…#gid=…')}
