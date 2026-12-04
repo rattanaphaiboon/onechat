@@ -9,13 +9,13 @@
 <meta name="apple-mobile-web-app-title" content="Rattana One Chat">
 <meta name="theme-color" content="#0d1b3e">
 <!-- แอพรุ่นก่อน v2.0 หาเลขเวอร์ชันด้วยชื่อเดิม "Rattana Purchase Chat vX" ใน 1,500 ไบต์แรก — ป้ายนี้ทำให้เครื่องที่ยังเปิดรุ่นเก่าเห็นแถบ "มีเวอร์ชันใหม่" -->
-<meta name="x-app-legacy" content="Rattana Purchase Chat v2.64">
+<meta name="x-app-legacy" content="Rattana Purchase Chat v2.65">
 <!-- แอพรุ่น v2.0–v2.07 หาเลขเวอร์ชันด้วยชื่อ "RTN Chat Hub vX" — คงไว้ให้เครื่องที่ยังเปิดรุ่นเก่าเห็นแถบอัปเดต -->
-<meta name="x-app-legacy2" content="RTN Chat Hub v2.64">
-<title>Rattana One Chat v2.64</title>
+<meta name="x-app-legacy2" content="RTN Chat Hub v2.65">
+<title>Rattana One Chat v2.65</title>
 <script type="application/json" id="whatsNew">{"items":[
-["⚡","เปิดแชทไวขึ้น","แชทที่รอตอบและแชทล่าสุดโหลดไว้ล่วงหน้า กดแล้วขึ้นทันที"],
-["🔄","ปุ่มรีเฟรชใช้ได้แล้ว","กดรีเฟรชด้านบนในโหมดชั่วคราวไม่ขึ้นข้อความผิดพลาดแล้ว"]
+["🎉","ระบบหลักกลับมาแล้ว","ใช้ One Chat ได้ตามปกติ แชทช่วงที่ระบบปิดดึงกลับมาให้แล้ว รูปช่วงนั้นให้ดูใน LINE OA Manager"],
+["📊","ไม่นับช่วงระบบปิดในสถิติ","24 พ.ย.–4 ธ.ค. ไม่นับเวลาตอบ และงดรางวัลสัปดาห์นี้ งานที่ยังค้างขึ้นรอตอบตามเดิม"]
 ]}</script>
 <link rel="icon" id="favicon" type="image/png" href="">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -1207,7 +1207,7 @@ body.dark .ov-g.good .w{color:#7be0a3}body.dark .ov-g.bad .w{color:#ff8a7e}
     <div id="liteOffer" style="margin-top:10px"><button class="btn btn-outline btn-sm" type="button" onclick="liteSetup()">🛟 ใช้โหมดชั่วคราว (Apps Script)</button></div>
     <div class="lg-wait" role="status"><div class="lg-spin"></div><b id="lgWaitMsg">กำลังเปิดแอพ…</b><div class="sub" id="lgWaitSub"></div>
       <div class="acts"><button class="btn btn-gold" type="button" onclick="retryGate()">ลองใหม่เดี๋ยวนี้</button><button class="btn btn-outline" type="button" onclick="doLogout()">ออกจากระบบ</button></div></div>
-    <div style="font-size:10px;color:var(--sub);margin-top:14px">Rattana One Chat v2.64 · 24/11/2569</div>
+    <div style="font-size:10px;color:var(--sub);margin-top:14px">Rattana One Chat v2.65 · 04/12/2569</div>
   </div>
 </div>
 
@@ -1257,7 +1257,7 @@ body.dark .ov-g.good .w{color:#7be0a3}body.dark .ov-g.bad .w{color:#ff8a7e}
   <i class="brand-mark" style="width:40px;height:40px" aria-hidden="true"></i>
   <div style="min-width:0" id="hdrAcct" onclick="toggleAcctMenu(event)">
     <div class="logo-text">Rattana <span>One Chat</span></div>
-    <span class="logo-sub" id="hdrGreet">แชท LINE · v2.64</span>
+    <span class="logo-sub" id="hdrGreet">แชท LINE · v2.65</span>
   </div>
   <div class="hdr-r">
     <div class="noti-wrap" id="notiWrap">
@@ -1555,7 +1555,7 @@ body.dark .ov-g.good .w{color:#7be0a3}body.dark .ov-g.bad .w{color:#ff8a7e}
 
 <script>
 // ═══════════════════════════════════════════════════════════
-//  Rattana One Chat v2.64 (เดิม RTN Chat Hub) — แชท LINE OA หลายบัญชี (จัดซื้อ · Rattana Official · Rattana Mart) + แดชบอร์ดการตอบแชท
+//  Rattana One Chat v2.65 (เดิม RTN Chat Hub) — แชท LINE OA หลายบัญชี (จัดซื้อ · Rattana Official · Rattana Mart) + แดชบอร์ดการตอบแชท
 //  (เดิมชื่อ Rattana Purchase Chat — v2.0 22/09/2569 เพิ่มหลายบัญชี: ล็อกอินครั้งเดียว เลือกบัญชี สิทธิ์และการตั้งค่าแยกต่อบัญชี)
 //  v2.01: ส่งเร็วขึ้น — เรียก pur-send ที่โตเกียว (ข้างฐานข้อมูล) + ปลุกเครื่องไว้ตอนเริ่มพิมพ์
 //  v2.02: บัญชีเลือกได้ว่า "แบ่งงานรายแชท" หรือไม่ (pur_settings.use_assignee) — ปิดแล้วซ่อนผู้รับผิดชอบ/รหัส PU ทั้งแอพ
@@ -1621,6 +1621,7 @@ body.dark .ov-g.good .w{color:#7be0a3}body.dark .ov-g.bad .w{color:#ff8a7e}
 //  v2.62 (24/11/2569): โหมดชั่วคราว (Lite v1.3) ส่งรูป/ไฟล์/สติกเกอร์ · ข้อความตอบด่วน · เสร็จแล้ว/ไม่ต้องตอบ · รูปโปรไฟล์แชท · สติกเกอร์ขาเข้าแสดงเป็นรูป
 //  v2.63 (24/11/2569): โหมดชั่วคราวเช็คการเปลี่ยนแปลงทุก 4 วินาที (Lite v1.4 apiStamp) แชทใหม่ขึ้นเร็วขึ้น
 //  v2.64 (24/11/2569): โหมดชั่วคราวดึงข้อความล่วงหน้า (msgsMany · Lite v1.6 แคชต่อแชท) เปิดแชทขึ้นทันที · ปุ่มรีเฟรชไม่เรียก Supabase · เทียบข้อความใหม่ด้วยรหัสข้อความสุดท้าย
+//  v2.65 (04/12/2569): ไม่นับงานช่วงระบบปิด 24/11–04/12 09:30 ในสถิติ/ภาพรวม/รางวัล (pur_outage)
 //  ฐานข้อมูล: Supabase (ตาราง pur_*  ดู supabase/pur-schema.sql)
 //  ส่งข้อความ: Edge Function pur-send · รับข้อความ: pur-webhook-line
 // ═══════════════════════════════════════════════════════════
@@ -4937,10 +4938,14 @@ async function checkOaFresh(){
 
 // v2.28 งานโดนแท็ก (pur_mentions) ตามตัวกรองปัจจุบัน — มีเฉพาะแชทกลุ่ม · ข้อความที่ถูกยกเลิกไม่นับ
 // นับเป็นผลงานของ "คนที่โดนแท็ก" (ไม่ใช่ผู้รับผิดชอบแชท) · ไม่รวมในการ์ดตัวเลขของทั้งทีม (ข้อความเดียวกันนับเป็นงานรอตอบของแชทอยู่แล้ว)
+// v2.65 ช่วงระบบปิด (Supabase ถูกระงับ) ไม่นับในสถิติ — เฉพาะงานที่ปิดแล้วและคาบเกี่ยวช่วงนี้ (งานที่ยังค้างยังขึ้นรอตอบ) · ตรงกับ pur_outage() ใน SQL
+const OUTAGE = [Date.parse('2026-11-24T00:00:00+07:00'), Date.parse('2026-12-04T09:30:00+07:00')];
+const inOutage = w => !!w.closed_at && Date.parse(w.started_at) < OUTAGE[1] && Date.parse(w.closed_at) >= OUTAGE[0];
 function visibleMentions(){
   const [from, to] = currentRange(); const f = +from, t = +to, sla = slaSec();
   if(dash.kind === 'user' || dash.person === 'none') return [];
   return (dash.data.mentions || []).filter(x => {
+    if(inOutage(x)) return false;   // v2.65
     if(x.closed_reason === 'unsent' || x.closed_reason === 'member_removed') return false;   // v2.46 คนที่โดนแท็กถูกลบ/ถอดสิทธิ์ = ไม่นับ
     const c = chatById.get(x.chat_id); if(c && c.exclude_kpi && !(String(x.by_name || '').startsWith('🏷') && !x.by_email)) return false;   // v2.43 งานแท็กสินค้านับแม้แชทไม่นับสถิติ
     return dash.person === 'all' || x.mentioned_email === dash.person;
@@ -4954,6 +4959,7 @@ function visibleMentions(){
 function visibleWaits(){
   const [from, to] = currentRange(); const f = +from, t = +to, sla = slaSec();
   return dash.data.waits.filter(w => {
+    if(inOutage(w)) return false;   // v2.65
     const c = chatById.get(w.chat_id); if(c && c.exclude_kpi) return false;
     if(dash.kind === 'user' && w.chat_kind !== 'user') return false;
     if(dash.kind === 'group' && w.chat_kind === 'user') return false;
@@ -6917,7 +6923,7 @@ async function loadOverview(){
       ]);
       const bad = [excl, ...teams, ...reps].find(r => r.error);
       if(bad) throw new Error(bad.error.message);
-      data = { waits, excl:new Set((excl.data || []).map(r => r.id)), teams:{}, reps:{}, oaLast:{} };
+      data = { waits:waits.filter(w => !inOutage(w)), excl:new Set((excl.data || []).map(r => r.id)), teams:{}, reps:{}, oaLast:{} };
       ids.forEach((id, i) => {
         data.teams[id] = teams[i].data || [];
         data.reps[id] = { cur:reps[i * 2].data || [], prev:reps[i * 2 + 1].data || [] };
