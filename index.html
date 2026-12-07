@@ -9,13 +9,13 @@
 <meta name="apple-mobile-web-app-title" content="Rattana One Chat">
 <meta name="theme-color" content="#0d1b3e">
 <!-- แอพรุ่นก่อน v2.0 หาเลขเวอร์ชันด้วยชื่อเดิม "Rattana Purchase Chat vX" ใน 1,500 ไบต์แรก — ป้ายนี้ทำให้เครื่องที่ยังเปิดรุ่นเก่าเห็นแถบ "มีเวอร์ชันใหม่" -->
-<meta name="x-app-legacy" content="Rattana Purchase Chat v2.66">
+<meta name="x-app-legacy" content="Rattana Purchase Chat v2.67">
 <!-- แอพรุ่น v2.0–v2.07 หาเลขเวอร์ชันด้วยชื่อ "RTN Chat Hub vX" — คงไว้ให้เครื่องที่ยังเปิดรุ่นเก่าเห็นแถบอัปเดต -->
-<meta name="x-app-legacy2" content="RTN Chat Hub v2.66">
-<title>Rattana One Chat v2.66</title>
+<meta name="x-app-legacy2" content="RTN Chat Hub v2.67">
+<title>Rattana One Chat v2.67</title>
 <script type="application/json" id="whatsNew">{"items":[
-["🏷","แท็กสินค้าแม่นขึ้น","แท็กเฉพาะแชทแจ้งราคาสินค้าใหม่/ปรับราคา · ข้อความที่มี \"จัดซื้อ: ชื่อ\" แท็กคนนั้นตรงๆ · ไม่แท็กผิดจากชื่อคนแจ้งแล้ว"],
-["🧹","ล้างแท็กผิดที่ค้างอยู่","งานแท็กสินค้าในแชทอื่น 47 งานปิดให้แล้ว"]
+["📣","ขอความเห็นจากทีม ทุกวันจันทร์","เจอบั๊กหรืออยากได้ฟีเจอร์ไหน กรอกในป๊อปอัปได้เลย · ส่งเพิ่มได้ตลอดที่ ตั้งค่า › แจ้งปัญหา/ขอฟีเจอร์"],
+["🎨","การ์ดสีครบเหมือนใน LINE","หัวการ์ดแบบไล่สี (เช่นข่าวสินค้าจากแอพบริหารสินค้า) แสดงสีถูกต้องแล้ว"]
 ]}</script>
 <link rel="icon" id="favicon" type="image/png" href="">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -1207,7 +1207,7 @@ body.dark .ov-g.good .w{color:#7be0a3}body.dark .ov-g.bad .w{color:#ff8a7e}
     <div id="liteOffer" style="margin-top:10px"><button class="btn btn-outline btn-sm" type="button" onclick="liteSetup()">🛟 ใช้โหมดชั่วคราว (Apps Script)</button></div>
     <div class="lg-wait" role="status"><div class="lg-spin"></div><b id="lgWaitMsg">กำลังเปิดแอพ…</b><div class="sub" id="lgWaitSub"></div>
       <div class="acts"><button class="btn btn-gold" type="button" onclick="retryGate()">ลองใหม่เดี๋ยวนี้</button><button class="btn btn-outline" type="button" onclick="doLogout()">ออกจากระบบ</button></div></div>
-    <div style="font-size:10px;color:var(--sub);margin-top:14px">Rattana One Chat v2.66 · 04/12/2569</div>
+    <div style="font-size:10px;color:var(--sub);margin-top:14px">Rattana One Chat v2.67 · 07/12/2569</div>
   </div>
 </div>
 
@@ -1257,7 +1257,7 @@ body.dark .ov-g.good .w{color:#7be0a3}body.dark .ov-g.bad .w{color:#ff8a7e}
   <i class="brand-mark" style="width:40px;height:40px" aria-hidden="true"></i>
   <div style="min-width:0" id="hdrAcct" onclick="toggleAcctMenu(event)">
     <div class="logo-text">Rattana <span>One Chat</span></div>
-    <span class="logo-sub" id="hdrGreet">แชท LINE · v2.66</span>
+    <span class="logo-sub" id="hdrGreet">แชท LINE · v2.67</span>
   </div>
   <div class="hdr-r">
     <div class="noti-wrap" id="notiWrap">
@@ -1555,7 +1555,7 @@ body.dark .ov-g.good .w{color:#7be0a3}body.dark .ov-g.bad .w{color:#ff8a7e}
 
 <script>
 // ═══════════════════════════════════════════════════════════
-//  Rattana One Chat v2.66 (เดิม RTN Chat Hub) — แชท LINE OA หลายบัญชี (จัดซื้อ · Rattana Official · Rattana Mart) + แดชบอร์ดการตอบแชท
+//  Rattana One Chat v2.67 (เดิม RTN Chat Hub) — แชท LINE OA หลายบัญชี (จัดซื้อ · Rattana Official · Rattana Mart) + แดชบอร์ดการตอบแชท
 //  (เดิมชื่อ Rattana Purchase Chat — v2.0 22/09/2569 เพิ่มหลายบัญชี: ล็อกอินครั้งเดียว เลือกบัญชี สิทธิ์และการตั้งค่าแยกต่อบัญชี)
 //  v2.01: ส่งเร็วขึ้น — เรียก pur-send ที่โตเกียว (ข้างฐานข้อมูล) + ปลุกเครื่องไว้ตอนเริ่มพิมพ์
 //  v2.02: บัญชีเลือกได้ว่า "แบ่งงานรายแชท" หรือไม่ (pur_settings.use_assignee) — ปิดแล้วซ่อนผู้รับผิดชอบ/รหัส PU ทั้งแอพ
@@ -1622,6 +1622,7 @@ body.dark .ov-g.good .w{color:#7be0a3}body.dark .ov-g.bad .w{color:#ff8a7e}
 //  v2.63 (24/11/2569): โหมดชั่วคราวเช็คการเปลี่ยนแปลงทุก 4 วินาที (Lite v1.4 apiStamp) แชทใหม่ขึ้นเร็วขึ้น
 //  v2.64 (24/11/2569): โหมดชั่วคราวดึงข้อความล่วงหน้า (msgsMany · Lite v1.6 แคชต่อแชท) เปิดแชทขึ้นทันที · ปุ่มรีเฟรชไม่เรียก Supabase · เทียบข้อความใหม่ด้วยรหัสข้อความสุดท้าย
 //  v2.65 (04/12/2569): ไม่นับงานช่วงระบบปิด 24/11–04/12 09:30 ในสถิติ/ภาพรวม/รางวัล (pur_outage)
+//  v2.67 (07/12/2569): การ์ด Flex รองรับพื้นไล่สี (background linearGradient) — หัวการ์ดข่าวสินค้าจากแอพบริหารสินค้าเคยเป็นสีขาว
 //  v2.66 (04/12/2569): คำอธิบายแท็กสินค้าตามกติกาใหม่ (pur-product-tag v1.1.0 — เฉพาะแชทแจ้งราคา · บรรทัด "จัดซื้อ:" · ทีละบรรทัด)
 //  ฐานข้อมูล: Supabase (ตาราง pur_*  ดู supabase/pur-schema.sql)
 //  ส่งข้อความ: Edge Function pur-send · รับข้อความ: pur-webhook-line
@@ -2944,6 +2945,15 @@ function fxBox(n, depth, horiz, blockCls, defPad){
   if(FX_ALIGNI.includes(n.alignItems))      st.push(`align-items:${n.alignItems}`);
 
   const bg = fxColor(n.backgroundColor);    if(bg) st.push(`background:${bg}`);
+  // v2.67 พื้นไล่สี (background:{type:'linearGradient'}) — ข่าวสินค้าจากแอพบริหารสินค้าใช้ · รับเฉพาะสี # และมุม deg (กันสไตล์ดิบ)
+  const gr = n.background;
+  if(gr && gr.type === 'linearGradient'){
+    const g1 = fxColor(gr.startColor), g2 = fxColor(gr.endColor), gc = fxColor(gr.centerColor);
+    const ang = /^-?\d{1,3}(\.\d+)?deg$/.test(String(gr.angle || '')) ? gr.angle : '0deg';
+    const pos = v => /^\d{1,3}(\.\d+)?%$/.test(String(v || '')) ? ' ' + v : '';
+    // มุมของ LINE ตรงกับ CSS (0deg = ล่างขึ้นบน · 90deg = ซ้ายไปขวา)
+    if(g1 && g2) st.push(`background:linear-gradient(${ang},${g1}${pos(gr.startColorPosition)}${gc ? ',' + gc + pos(gr.centerPosition) : ''},${g2}${pos(gr.endColorPosition)})`);
+  }
   const bc = fxColor(n.borderColor), bw = fxLen(n.borderWidth, FX_BORDER);
   if(bc || bw) st.push(`border:${bw || '1px'} solid ${bc || '#e6e9f0'}`);
   const cr = fxLen(n.cornerRadius, FX_GAP); if(cr) st.push(`border-radius:${cr}`);
@@ -4645,6 +4655,40 @@ function maybeShowUpdated(){
   setTimeout(() => showWhatsNew('after', APP_VERSION, parseWhatsNew(document.head.innerHTML)), 1800);
 }
 
+// ═══ v2.67 ขอความเห็นจากทีม (บั๊ก/ฟีเจอร์) — ขึ้นเองทุกวันจันทร์ (เวลาไทย) วันละครั้งต่อเครื่อง · ส่งเพิ่มได้ตลอดที่ ตั้งค่า · เก็บที่ pur_feedback ═══
+const FB_KEY = 'pur.fbDay';
+const bkkYmd = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);       // วันที่ตามเวลาไทย
+const isBkkMonday = () => new Date(Date.now() + 7 * 3600e3).getUTCDay() === 1;
+function maybeAskFeedback(tries = 0){
+  if(DEMO || !me || !isBkkMonday() || LS.get(FB_KEY) === bkkYmd()) return;
+  if(!started || !acct || wnBusy() || !$('acctGate').classList.contains('hide')){ if(tries < 60) setTimeout(() => maybeAskFeedback(tries + 1), 3000); return; }
+  openFeedback(true);
+}
+function openFeedback(auto){
+  if(auto) LS.set(FB_KEY, bkkYmd());      // ขึ้นเองวันละครั้ง (ปิดไปแล้ววันนั้นไม่ตามกวน)
+  openModal('📣 ขอความเห็นเรื่องแอพ', `
+    <div class="txt-sm" style="line-height:1.6;margin-bottom:10px">ที่ผ่านมาใช้ <b>Rattana One Chat</b> แล้วเจอปัญหา หรืออยากได้อะไรเพิ่ม บอกได้เลย 🙏<br>
+      <span class="txt-muted">เช่น ข้อความไม่เข้า/เข้าช้า/ซ้ำ · รูปหรือการ์ดไม่ขึ้น · แท็กผิดคน · ตัวเลขงานรอตอบไม่ตรง · แจ้งเตือนไม่เด้ง · ปุ่มหรือเมนูที่อยากได้</span></div>
+    <div style="display:flex;gap:6px;margin-bottom:8px">
+      <label class="chip"><input type="radio" name="fbKind" value="bug" checked> 🐞 บั๊ก/ติดขัด</label>
+      <label class="chip"><input type="radio" name="fbKind" value="feature"> ✨ อยากได้เพิ่ม</label></div>
+    <textarea id="fbBody" class="input" rows="5" maxlength="4000" style="width:100%" placeholder="เล่าสั้นๆ ว่าเจออะไร แชทไหน ประมาณกี่โมง หรืออยากให้ทำอะไร"></textarea>
+    <div class="txt-sm txt-muted" style="margin-top:6px">มีภาพหน้าจอ ส่งในแชท LINE กับบัญชี OA ได้เลย · ป๊อปอัปนี้ขึ้นทุกวันจันทร์ · ส่งเพิ่มได้ตลอดที่ ตั้งค่า</div>`,
+    `<button class="btn btn-outline" onclick="closeModal()">ไว้ทีหลัง</button><button class="btn btn-gold" id="fbSend" onclick="sendFeedback()">ส่งความเห็น</button>`);
+}
+async function sendFeedback(){
+  const body = ($('fbBody')?.value || '').trim();
+  if(body.length < 2){ showToast('พิมพ์รายละเอียดก่อนนะ', 'info'); return; }
+  const kind = document.querySelector('input[name="fbKind"]:checked')?.value || 'other';
+  $('fbSend').disabled = true;
+  try{
+    const { error } = await sb.rpc('pur_feedback_add', { p_kind:kind, p_body:body, p_account:acct?.id ?? null, p_ver:APP_VERSION });
+    if(error) throw error;
+    modalSnap = modalVals(); closeModal();
+    showToast('ส่งแล้ว ขอบคุณมาก 🙌', 'success', 4000);
+  }catch(e){ $('fbSend').disabled = false; showToast('ส่งไม่สำเร็จ: ' + (e.message || e), 'error'); }
+}
+
 // ── แจ้งเตือนตอนไม่ได้เปิดแอพ (Web Push) ──────────────────────
 // แจ้งเตือนในแอพข้างบนทำงานเฉพาะตอนเปิดแอพค้างไว้ · ส่วนนี้ให้เซิร์ฟเวอร์ยิงมาหาเครื่อง
 // แม้ปิดแอพ/ปิดจอ โดยผ่าน service worker (sw.js)
@@ -6011,7 +6055,7 @@ let peopleQ = '';
 function renderSettings(){
   if(view !== 'set') return;
   const sup = isSup();
-  $('setContent').innerHTML = helpCardHtml() + linkCardHtml() + notiCardHtml() + (sup ? briefCardHtml() : '') + (isAdmin() ? accountsCardHtml() + accessCardHtml() + lineSheetCardHtml() : '') + (sup ? teamCardHtml() + peopleCardHtml() + hoursCardHtml() : '') + quickCardHtml() + tagsCardHtml() + (sup ? whCardHtml() + (acct?.slug === 'purchase' ? prodCardHtml() : '') + ackCardHtml() + quotaCardHtml() : '') + (isAdmin() ? adminCardHtml() : '') + (sup ? aboutCardHtml() : '');   // v2.22 พนักงานเห็นแค่ของตัวเอง (ผูก LINE · แจ้งเตือน · ข้อความตอบด่วน · v2.41 + ป้ายสถานะแชท) · v2.41 การ์ดแท็กสินค้าเฉพาะบัญชีจัดซื้อ
+  $('setContent').innerHTML = helpCardHtml() + fbCardHtml() + linkCardHtml() + notiCardHtml() + (sup ? briefCardHtml() : '') + (isAdmin() ? accountsCardHtml() + accessCardHtml() + lineSheetCardHtml() : '') + (sup ? teamCardHtml() + peopleCardHtml() + hoursCardHtml() : '') + quickCardHtml() + tagsCardHtml() + (sup ? whCardHtml() + (acct?.slug === 'purchase' ? prodCardHtml() : '') + ackCardHtml() + quotaCardHtml() : '') + (isAdmin() ? adminCardHtml() : '') + (sup ? aboutCardHtml() : '');   // v2.22 พนักงานเห็นแค่ของตัวเอง (ผูก LINE · แจ้งเตือน · ข้อความตอบด่วน · v2.41 + ป้ายสถานะแชท) · v2.41 การ์ดแท็กสินค้าเฉพาะบัญชีจัดซื้อ
   if(sup && peopleOpen) renderPeopleRows();
   if(sup && oaAdmins === null && !DEMO) loadOaAdmins();
 }
@@ -6160,6 +6204,10 @@ async function setAccess(sel){
   accessMx = null; await loadAccessMx();
 }
 
+// v2.67 แจ้งปัญหา/ขอฟีเจอร์ได้ตลอด
+const fbCardHtml = () => `<div class="card"><div class="card-head"><h3>📣 แจ้งปัญหา / ขอฟีเจอร์</h3>
+  <div class="hint">เจอบั๊ก ใช้งานติดขัด หรืออยากได้อะไรเพิ่มในแอพ บอกได้ทุกเมื่อ</div></div>
+  <div class="card-body"><button class="btn btn-gold" onclick="openFeedback(false)">📣 ส่งความเห็น</button></div></div>`;
 // ── ผูก LINE ของฉัน ──
 function linkCardHtml(){
   const mine = [...people.values()].filter(p => p.member_email === me.email);
@@ -7418,7 +7466,8 @@ async function showApp(){
   document.addEventListener('visibilitychange', () => { if(!document.hidden) checkUpdate(); });   // แจ้งเตือน: โหลดค่าตั้ง (scope ขึ้นกับสิทธิ์) แล้วเริ่มเฝ้า SLA
   setView((v => v === 'blast' ? 'chat' : v)(LS.get('pur.view')) || 'chat');   // v2.57 หน้าบรอดแคสต์ในแอพไม่มีทางเข้าแล้ว
   setTimeout(() => showRemind('open'), 1500);                      // v2.31 ป๊อปอัป "อย่าลืมตอบแชทนะ"
-  if(!DEMO) maybeShowUpdated();                                     // v2.58 "อัปเดตเรียบร้อย" + ของใหม่
+  if(!DEMO) maybeShowUpdated();
+  if(!DEMO) setTimeout(() => maybeAskFeedback(), 6000);             // v2.67 ขอความเห็นจากทีม (ทุกวันจันทร์)                                     // v2.58 "อัปเดตเรียบร้อย" + ของใหม่
   setTimeout(maybeStartTour, 3000);                                // v2.58 สอนใช้ครั้งแรก (รอป๊อปอัปเตือนปิดก่อน)
   // ตัวเลข "รอมานาน" เดินตามเวลาจริง
   // ตัวเลข "รอมานาน" เดินตามเวลาจริง — ข้ามตอนแอพถูกซ่อน ไม่มีใครดูอยู่ก็ไม่ต้องเปลืองแรงเครื่อง
